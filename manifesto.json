@@ -1,6 +1,6 @@
 {
-  "versao_app": "v.4.3.9",
-  "url_instalador": "https://github.com/kitaoka-bpm/EchoVet-Pro/releases/download/v4.3.9/EchoVetPro.exe",
-  "hash_sha256": "911cce1d4d59af2322445b637eea29b90ad57bd3e548423bf7be0415507fc7c3",
-  "notas": "v.4.3.9 - Novidades: no cadastro de conta nova, o e-mail passa a ser confirmado por um link enviado na hora (com opcao de reenviar o e-mail de confirmacao). O programa tambem passa a mostrar avisos e recados da equipe EchoVet Pro."
+  "versao_app": "v.4.4.0",
+  "url_instalador": "https://github.com/kitaoka-bpm/EchoVet-Pro/releases/download/v4.4.0/EchoVetPro.exe",
+  "hash_sha256": "8741b3000ccfcf10e2569712746e6f51ffe94c8c88043a421879f3a28838fe5a",
+  "notas": "v.4.4.0 - Novidades: leitura das imagens do exame mais precisa (as telas sao lidas na resolucao original, sem reducao). Termos de Uso e Politica de Privacidade com aceite no programa. Quando o acesso e encerrado (ex.: troca de senha), aviso com botao para entrar de novo. Faixa de aviso quando o computador esta sem internet. O programa passa a abrir uma janela por vez."
 }
