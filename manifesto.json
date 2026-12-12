@@ -1,6 +1,6 @@
 {
-  "versao_app": "v.4.4.0",
-  "url_instalador": "https://github.com/kitaoka-bpm/EchoVet-Pro/releases/download/v4.4.0/EchoVetPro.exe",
-  "hash_sha256": "8741b3000ccfcf10e2569712746e6f51ffe94c8c88043a421879f3a28838fe5a",
-  "notas": "v.4.4.0 - Novidades: leitura das imagens do exame mais precisa (as telas sao lidas na resolucao original, sem reducao). Termos de Uso e Politica de Privacidade com aceite no programa. Quando o acesso e encerrado (ex.: troca de senha), aviso com botao para entrar de novo. Faixa de aviso quando o computador esta sem internet. O programa passa a abrir uma janela por vez."
+  "versao_app": "v.4.5.0",
+  "url_instalador": "https://github.com/kitaoka-bpm/EchoVet-Pro/releases/download/v4.5.0/EchoVetPro.exe",
+  "hash_sha256": "1fa83780660ecdd16101388ff247fd6aac2e9a8873faeb83e12b914ddbd3616a",
+  "notas": "v.4.5.0 - Novidades: exames salvos na nuvem (os laudos gerados ficam guardados na sua conta e podem ser abertos, editados e impressos em qualquer computador ou pelo celular, na versao web). Com a assinatura vencida, os exames salvos continuam acessiveis (gerar laudo fica bloqueado ate renovar). Novo guia de primeiro acesso. Botao \"Otimizar dimensoes\" no laudo e assinatura que nao se divide mais entre paginas. Atalhos no menu para a versao web e para abrir no celular. O programa abre maximizado. Melhorias de seguranca."
 }
