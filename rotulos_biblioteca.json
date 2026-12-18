@@ -1,5 +1,5 @@
 {
-  "versao": "2.357",
+  "versao": "2.358",
   "rotulos": {
     "IVSd": "SIVd",
     "IVSTd": "SIVd",
@@ -411,7 +411,9 @@
     "et": "TE",
     "Disntens.": "IDRDAP_str",
     "T.desac.VM": "TdesacE",
-    "tdesacvm": "TdesacE"
+    "tdesacvm": "TdesacE",
+    "MV E pt": "OndaE",
+    "MV A pt": "OndaA"
   },
   "ignorar": [
     "LVID",
@@ -431,7 +433,6 @@
     "LVEDV",
     "LVESV",
     "SV",
-    "EF",
     "LVIDd Index",
     "LVIDs Index",
     "LVPWd Index",
@@ -550,14 +551,11 @@
     "MV PHT",
     "MV PG",
     "MV Vmax",
-    "LV Vol s",
-    "LV Vol d",
     "E' Sept",
     "IVCT",
     "Masaa VED(ASE)",
     "IVRT/ICT",
     "MPI",
-    "ET",
     "e' sep",
     "RVOT VTI",
     "RVOT Vmax",
@@ -642,7 +640,8 @@
     "LVd Index(M)",
     "%LVIDd Index(M)",
     "LVIDs.Index(M)",
-    "LVIDsN(M)"
+    "LVIDsN(M)",
+    "A/E"
   ],
   "config_blacklist": [
     "AP",
