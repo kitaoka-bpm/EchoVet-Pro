@@ -1,6 +1,6 @@
 {
-  "versao_app": "v.4.5.2",
-  "url_instalador": "https://github.com/kitaoka-bpm/EchoVet-Pro/releases/download/v4.5.2/EchoVetPro.exe",
-  "hash_sha256": "f851b7a70cfac1520d930d5512aed1d984dff71215d3f18d74d8b94f1e9382bb",
-  "notas": "v.4.5.2 - Perfis de laudo sincronizados entre todos os seus dispositivos e a versao web, sem perder nem duplicar nenhum perfil. Nova caixa do logo: o que voce enquadra e o que sai no laudo. Logo com mais qualidade no laudo. Sua cor: escolha a cor do laudo no quadro de cores ou digitando o codigo da cor da sua marca. Aviso claro quando o arquivo de imagem nao e aceito (logo, marca d'agua e assinatura: JPG ou PNG; exames: JPG, PNG, BMP, TIFF ou PDF). Janelas de aviso no visual do EchoVet. Busca de exames mais completa. Botao Abrir em Exames Salvos. Carregar exame: 'Manter os dados' agora traz as medidas do arquivo e mantem os dados do paciente que voce ja digitou; 'Substituir' deixa na galeria so as imagens do exame novo. Textos corrigidos na lista de exames e nas mensagens."
+  "versao_app": "v.4.5.3",
+  "url_instalador": "https://github.com/kitaoka-bpm/EchoVet-Pro/releases/download/v4.5.3/EchoVetPro.exe",
+  "hash_sha256": "98c452b9489a02b498084adc0e86c0ccc4365ae55145db32dc4b9c621f650010",
+  "notas": "v.4.5.3 - Novo botao Salvar e gerar PDF no topo do laudo: o exame so e salvo quando voce clica nele, ja com as correcoes feitas no laudo. O botao Gerar laudo agora so mostra o laudo. Se voce tentar comecar um exame novo, fechar o programa ou atualizar o EchoVet com um laudo ainda nao salvo, o EchoVet pergunta antes. Se o computador desligar ou reiniciar com um laudo ainda nao salvo, o EchoVet salva o exame sozinho. Abrir um exame salvo so para gerar o PDF de novo nao cria uma copia dele na nuvem."
 }
