@@ -1,6 +1,6 @@
 {
-  "versao_app": "v.4.5.4",
-  "url_instalador": "https://github.com/kitaoka-bpm/EchoVet-Pro/releases/download/v4.5.4/EchoVetPro.exe",
-  "hash_sha256": "2243dd52f152689bb1ed71b67fe12bae809ca69dd3dc0320144e58592fc2a6a6",
-  "notas": "v.4.5.4 - Se voce clicar em Gerar laudo enquanto o exame ainda esta sendo lido, o EchoVet pede para esperar a leitura terminar, em vez de gerar o laudo sem os valores. A janela Laudo nao salvo de um exame que ja foi salvo agora explica que as mudancas se perdem e que o exame continua em Exames salvos como estava. O EchoVet tambem pergunta antes de fechar com um laudo ainda nao salvo pela janela de entrar e pelo botao Sair do programa das janelas de aparelhos e dos Termos."
+  "versao_app": "v.4.5.5",
+  "url_instalador": "https://github.com/kitaoka-bpm/EchoVet-Pro/releases/download/v4.5.5/EchoVetPro.exe",
+  "hash_sha256": "bad166a52f638c90a1400b1098270c7c0e1097ebe9b231fe9a7e5961179d01c3",
+  "notas": "v.4.5.5 - Nova pagina Suporte, em Configuracoes: Ajude-nos a melhorar, para enviar uma falha na leitura de exames ou uma sugestao, com uma imagem se quiser. Depois do primeiro laudo em PDF, o EchoVet pergunta uma unica vez se as medidas foram lidas corretamente. Leitura das medidas revisada e logo novo."
 }
